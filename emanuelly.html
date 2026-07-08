@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Linha Invisível: A Realidade do Ballet</title>
+    <style>
+        :root {
+            --fundo: #fbf8f7; /* Off-white rosado muito suave */
+            --card-fundo: #ffffff; /* Branco puro para os blocos */
+            --texto-principal: #3a2e2e; /* Marrom acinzentado escuro e suave */
+            --texto-secundario: #8c7373; /* Rosa antigo queimado */
+            --rosa-intenso: #d4a3a3; /* Rosa pastel elegante */
+            --rosa-suave: #e8d3d3; /* Rosa claro para detalhes */
+            --borda: #f0e4e4; /* Divisórias sutis */
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.8;
+            background-color: var(--fundo);
+            color: var(--texto-principal);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            text-align: center;
+            padding: 90px 20px 50px 20px;
+            background: linear-gradient(180deg, #f5eae8 0%, var(--fundo) 100%);
+        }
+
+        header h1 {
+            font-size: 2.4rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: var(--texto-secundario);
+            margin: 0 0 15px 0;
+        }
+
+        header p {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: var(--texto-secundario);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 20px auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .artigo {
+            background-color: var(--card-fundo);
+            border: 1px solid var(--borda);
+            border-radius: 16px;
+            padding: 50px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(212, 163, 163, 0.07);
+        }
+
+        .artigo h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            color: var(--texto-secundario);
+            margin-top: 45px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--borda);
+            padding-bottom: 12px;
+        }
+
+        .artigo h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .artigo p {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            text-align: justify;
+            color: var(--texto-principal);
+        }
+
+        .citacao {
+            font-style: italic;
+            border-left: 2px solid var(--rosa-intenso);
+            padding-left: 20px;
+            margin: 35px 0;
+            color: var(--texto-secundario);
+        }
+
+        /* Seção do Botão de Like Modificada */
+        .like-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            border-top: 1px solid var(--borda);
+            padding-top: 35px;
+            margin-top: 50px;
+        }
+
+        .btn-like {
+            background-color: transparent;
+            border: 1px solid var(--rosa-intenso);
+            color: var(--texto-secundario);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            padding: 10px 28px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+            border-radius: 30px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-like:hover {
+            background-color: var(--fundo);
+            transform: translateY(-1px);
+        }
+
+        .btn-like.liked {
+            background-color: var(--rosa-intenso);
+            color: white;
+            border-color: var(--rosa-intenso);
+        }
+
+        .contador-likes {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--texto-secundario);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--texto-secundario);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            border-top: 1px solid var(--borda);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>A Linha Invisível</h1>
+        <p>A sutileza da dança clássica e o peso emocional que as sapatilhas carregam nos bastidores.</p>
+    </header>
+
+    <div class="container">
+
+        <article class="artigo">
+            <h2>A Iniciação e o Despertar da Rigidez</h2>
+            <p>A infância de uma bailarina começa envolta em um universo lúdico de tules, fitas e músicas de caixinha de música. Nos primeiros anos do <i>baby class</i>, a dança é uma extensão da brincadeira e da livre expressão corporal. Contudo, essa atmosfera suave passa por uma transição drástica por volta dos sete aos nove anos. É nesse momento que a disciplina operacional do ballet clássico assume o controle. O foco se desloca para o alinhamento esquelético rigoroso, a repetição matemática na barra e o condicionamento da flexibilidade, exigindo uma maturidade física e psicológica precoce de crianças que ainda descobrem o mundo.</p>
+
+            <h2>A Ditadura do Espelho e a Autocobrança</h2>
+            <p>Conforme os anos avançam, a rotina diária passa a ser mediada por um juiz implacável: o espelho da sala de ensaios. Ele deixa de ser um reflexo de vaidade e assume o papel de uma ferramenta de autópsia visual contínua. As bailarinas são treinadas para identificar exclusivamente os erros — a quebra milimétrica de uma linha, um joelho que não esticou completamente ou variações mínimas no contorno do corpo. Essa busca obsessiva pela simetria ideal constrói uma autocobrança crônica, onde o cansaço mental frequentemente supera a exaustão física, impedindo o reconhecimento da própria evolução técnica.</p>
+
+            <div class="citacao">
+                "A leveza que flutua no palco é esculpida pelo peso de uma vigilância silenciosa e diária diante do vidro."
+            </div>
+
+            <h2>A Arena das Audições</h2>
+            <p>Toda uma trajetória de renúncias, ausência em eventos familiares e treinos sob temperaturas extremas é testada em exames que duram menos de duas horas. Nas salas de audição das grandes companhias e escolas internacionais, centenas de profissionais alinham-se lado a lado, identificadas apenas por números colados ao collant. Sob o olhar analítico e gélido de diretores e coreógrafos, não há espaço para a expressão de dores, vulnerabilidades ou o nervosismo do momento. O veredito é rápido e, muitas vezes, indiferente. Desenvolver uma estabilidade psicológica para processar rejeições frequentes torna-se tão vital quanto a própria força física.</p>
+
+            <h2>A Competitividade Silenciosa</h2>
+            <p>O ambiente dos bastidores raramente abriga rivalidades escandalosas; a disputa opera em camadas sutis e veladas. Ela se manifesta na contagem silenciosa de piruetas da colega ao lado, na avaliação do grau de extensão do colo de pé alheio e na eterna busca pela atenção e aprovação dos mestres de ensaio. Conquistar um papel de destaque ou subir na hierarquia do corpo de baile significa, inevitavelmente, ultrapassar pessoas que compartilham a mesma barra de treino e os mesmos sonhos diariamente, transformando conexões de amizade em um campo de tensão velada.</p>
+
+            <h2>O Sangue Oculto pelo Sorriso</h2>
+            <p>A estética clássica exige que o esforço extremo pareça completamente natural e desprovido de gravidade. Por trás da delicadeza dos figurinos e das luzes do teatro, escondem-se sapatilhas de ponta marcadas pelo desgaste, unhas danificadas e processos inflamatórios crônicos. A regra de ouro que governa a profissão é a dissimulação absoluta do sofrimento: no momento em que as cortinas se abrem, as dores físicas precisam ser isoladas por obrigação técnica, permitindo que a bailarina entregue um sorriso sereno enquanto o corpo opera em seu limite estrutural.</p>
+
+            <!-- Área Interativa de Curtidas -->
+            <div class="like-container">
+                <button class="btn-like" id="likeBtn">
+                    <span id="heartIcon">❤</span> Guardar no coração
+                </button>
+                <span class="contador-likes"><span id="likeCount">42</span> reflexões salvas</span>
+            </div>
+        </article>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 — Crônicas da Dança Real. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const likeBtn = document.getElementById('likeBtn');
+        const likeCount = document.getElementById('likeCount');
+        let totalLikes = parseInt(likeCount.innerText);
+        let hasLiked = false;
+
+        likeBtn.addEventListener('click', () => {
+            if (!hasLiked) {
+                totalLikes++;
+                likeCount.innerText = totalLikes;
+                likeBtn.classList.add('liked');
+                hasLiked = true;
+            } else {
+                totalLikes--;
+                likeCount.innerText = totalLikes;
+                likeBtn.classList.remove('liked');
+                hasLiked = false;
+            }
+        });
+    </script>
+
+</body>
+</html>
